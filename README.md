@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Food Calorie Estimator — Pattern Recognition
 
 A Python/Flask project using hand-crafted HSV histogram, HOG and LBP image features, KNN and SVM classifiers, and K-Means clustering. No pretrained networks or transfer learning are used.
@@ -55,3 +56,6 @@ Training creates `artifacts/models/`, `artifacts/processed/`, and `artifacts/met
 
 ## Team workflow
 Use GitHub branches and commits so each member's work is visible. Keep the dataset, artifacts, virtual environment and caches out of version control.
+=======
+# FoodCalorieEstimator
+>>>>>>> 9b2d2b06aa89935078e5af14181b55c12ae7bcc8
