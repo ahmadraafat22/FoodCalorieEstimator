@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+artifacts/
+data/food-101/
+.DS_Store
